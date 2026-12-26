@@ -4,10 +4,10 @@
     {
       "id": "dc-md-va",
       "name": "DC, Maryland and Virginia",
-      "osm_date": "2026-12-24T21:21:14Z",
+      "osm_date": "2026-12-25T21:21:35Z",
       "package_format": 1,
-      "download_size": 1645485704,
-      "installed_size": 3165502778,
+      "download_size": 1645715402,
+      "installed_size": 2759899580,
       "bbox": [
         -83.68,
         36.54,
@@ -1023,7 +1023,7 @@
           ]
         ]
       },
-      "base": "https://github.com/nikos2wheels/hudferrostar-regions/releases/download/dc-md-va-2026-12-24/"
+      "base": "https://github.com/nikos2wheels/hudferrostar-regions/releases/download/dc-md-va-2026-12-25/"
     }
   ]
 }
