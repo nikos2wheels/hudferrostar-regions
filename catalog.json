@@ -1023,7 +1023,14 @@
           ]
         ]
       },
-      "base": "https://github.com/nikos2wheels/hudferrostar-regions/releases/download/dc-md-va-2026-12-25/"
+      "base": "https://github.com/nikos2wheels/hudferrostar-regions/releases/download/dc-md-va-2026-12-25/",
+      "alerts": {
+        "osm_date": "2026-12-26T21:21:21Z",
+        "format": 1,
+        "url": "https://github.com/nikos2wheels/hudferrostar-regions/releases/download/dc-md-va-alerts-2026-12-26/alerts.sqlite.gz",
+        "size": 390573,
+        "sha256": "0dc171bc1cad01a3ec45f69e9ad68e50806609333e25b7a76e211b3ead8a859c"
+      }
     }
   ]
 }
